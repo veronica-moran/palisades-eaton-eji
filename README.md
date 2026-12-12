@@ -1,7 +1,7 @@
 
 # Palisades and Eaton Fires: Fire Burn Scars and Housing Cost Burden
 
-![Figure 1. Palisades Fire. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palisades_Playa_Vista.jpg)](images/palisades_mt.jpg){width=90%}
+![Figure 1. Palisades Fire. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palisades_Playa_Vista.jpg)](images/palisades_mt.jpg)
 
 ## Purpose
 
